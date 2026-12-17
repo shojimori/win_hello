@@ -1,0 +1,20 @@
+.vs/
+Debug/
+Release/
+Win32/
+x64/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.idb
+*.tlog
+*.VC.db
+
+# 復元可能な生成物・配布アーカイブ・退避バックアップ
+packages/
+*.tgz
+sprites-backup-*/
+*.bak-*
